@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Kunuz Sunnah</string>
+    <string name="book_title_en">Sahih Kunuz as-Sunnah</string>
+    <string name="book_title_ar">صَحِيحُ كُنُوزِ السُّنَّةِ النَّبَوِيَّةِ</string>
+    <string name="book_subtitle">Authentic Treasures of the Prophetic Sunnah</string>
+    <string name="book_author">Compiled by Baree\' Irfan Tawfiq</string>
+    <string name="book_author_ar">بارع عرفان توفيق</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_treasures">Treasures</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_web">Web Book</string>
+
+    <!-- Home Screen -->
+    <string name="continue_reading">Continue Reading</string>
+    <string name="start_reading">Begin Reading</string>
+    <string name="daily_treasure">Daily Treasure</string>
+    <string name="shuffle_treasure">Another Gem</string>
+    <string name="chapters_heading">Chapters of the Book</string>
+    <string name="chapters_subtitle">Authentic virtues, remembrances, and heart-softening traditions</string>
+    <string name="reading_progress_label">%1$d of %2$d treasures read</string>
+    <string name="hadith_count_format">%1$d hadiths</string>
+    <string name="read_chapter">Open Chapter</string>
+
+    <!-- Daily Morning Notification -->
+    <string name="notif_channel_name">Morning Hadith Treasures</string>
+    <string name="notif_channel_desc">Delivers a featured authentic Hadith from Sahih Kunuz as-Sunnah each morning with a link to read its full context.</string>
+    <string name="notif_title_prefix">Morning Treasure • %1$s</string>
+    <string name="notif_open_context">Read Full Context</string>
+    <string name="morning_reminder_title">Morning Hadith Reminder</string>
+    <string name="morning_reminder_subtitle">Receive a featured authentic Hadith every morning with one-tap deep link to its full chapter context.</string>
+    <string name="morning_reminder_enabled_status">Daily at %1$s</string>
+    <string name="morning_reminder_disabled_status">Off — tap to schedule</string>
+    <string name="morning_reminder_toggle">Enable Morning Hadith</string>
+    <string name="morning_reminder_time_label">Delivery Time</string>
+    <string name="morning_reminder_preview_btn">Send Sample Notification</string>
+    <string name="morning_reminder_preview_sent">Morning Hadith notification sent — tap it to test deep link</string>
+    <string name="morning_reminder_permission_denied">Notification permission was declined. Enable notifications in Android Settings to receive daily morning Hadiths.</string>
+    <string name="morning_reminder_icon_desc">Morning Hadith reminder settings</string>
+
+    <!-- Reader Screen -->
+    <string name="back_description">Navigate back</string>
+    <string name="display_settings">Display Settings</string>
+    <string name="reading_theme">Reading Atmosphere</string>
+    <string name="theme_parchment">Parchment</string>
+    <string name="theme_sepia">Sepia</string>
+    <string name="theme_emerald_night">Night</string>
+    <string name="script_display">Script Display</string>
+    <string name="script_bilingual">Bilingual</string>
+    <string name="script_arabic">Arabic</string>
+    <string name="script_english">English</string>
+    <string name="text_size">Typography Scale</string>
+    <string name="show_reflections">Show Treasure Reflections</string>
+    <string name="treasure_reflection">Treasure Reflection</string>
+    <string name="personal_note">Personal Study Note</string>
+    <string name="add_note">Add Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="save_note">Save Note</string>
+    <string name="delete_note">Remove</string>
+    <string name="cancel">Cancel</string>
+    <string name="note_placeholder">Write a personal reflection or reminder on how to practice this Sunnah…</string>
+    <string name="mark_read">Mark Read</string>
+    <string name="marked_read">Read</string>
+    <string name="bookmark_action">Save</string>
+    <string name="bookmarked_action">Saved</string>
+    <string name="organize_lists">Lists</string>
+    <string name="share_hadith">Share</string>
+    <string name="copy_hadith">Copy</string>
+    <string name="copied_feedback">Hadith copied to clipboard</string>
+    <string name="dhikr_practice">Practice Dhikr</string>
+    <string name="dhikr_tap_hint">Tap to count</string>
+    <string name="dhikr_completed">Completed</string>
+    <string name="dhikr_reset">Reset</string>
+    <string name="prev_chapter">Previous</string>
+    <string name="next_chapter">Next Chapter</string>
+    <string name="featured_deep_link_badge">Opened from Morning Treasure</string>
+
+    <!-- Search Screen -->
+    <string name="search_title">Search &amp; Explore</string>
+    <string name="search_placeholder">Search keywords, Arabic, narrator, source…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="filter_all">All Chapters</string>
+    <string name="filter_source_heading">Source &amp; Practice</string>
+    <string name="filter_chapter_heading">Chapters</string>
+    <string name="filter_keywords_heading">Quick Keywords</string>
+    <string name="filter_source_all">All Sources</string>
+    <string name="filter_source_bukhari">Bukhari</string>
+    <string name="filter_source_muslim">Muslim</string>
+    <string name="filter_source_tirmidhi">Tirmidhi</string>
+    <string name="filter_source_abudawud">Abu Dawud</string>
+    <string name="filter_countable">Practice Dhikr</string>
+    <string name="reset_filters">Reset Filters</string>
+    <string name="search_results_count">%1$d authentic treasures found</string>
+    <string name="search_empty_title">No matching treasures</string>
+    <string name="search_empty_body">Try clearing a keyword chip or searching by narrator (e.g. Abu Hurayrah), Arabic phrase, or source (e.g. Bukhari, Muslim).</string>
+
+    <!-- Saved & Custom Lists Screen -->
+    <string name="saved_title">Saved &amp; Lists</string>
+    <string name="saved_tab_all">All Saved</string>
+    <string name="saved_tab_lists">My Lists</string>
+    <string name="saved_tab_notes">Study Notes</string>
+    <string name="create_list">New List</string>
+    <string name="create_list_title">Create Custom List</string>
+    <string name="rename_list_title">Edit Custom List</string>
+    <string name="list_name_label">List Name</string>
+    <string name="list_name_placeholder">e.g. Friday Virtues, Memorize, Family Circle</string>
+    <string name="list_desc_label">Description (optional)</string>
+    <string name="list_desc_placeholder">Short note on what this collection is for</string>
+    <string name="list_color_label">Accent Color</string>
+    <string name="save_to_lists_title">Save to Custom Lists</string>
+    <string name="save_to_lists_subtitle">Organize this Hadith into one or more personal collections</string>
+    <string name="delete_list_confirm">Delete List</string>
+    <string name="list_item_count">%1$d saved</string>
+    <string name="saved_empty_bookmarks_title">Your Manuscript Ribbon Awaits</string>
+    <string name="saved_empty_bookmarks_body">Save any Hadith while reading to gather your favorite treasures and organize them into custom lists.</string>
+    <string name="saved_empty_list_title">This List Is Ready</string>
+    <string name="saved_empty_list_body">Tap the Save button on any Hadith in the book to add it to this custom list.</string>
+    <string name="saved_empty_notes_title">No Reflections Written Yet</string>
+    <string name="saved_empty_notes_body">Tap the note icon on any Hadith to record personal insights, reminders, or intentions.</string>
+    <string name="explore_chapters">Explore Chapters</string>
+
+    <!-- Web Book Screen -->
+    <string name="web_title">Live Web Edition</string>
+    <string name="web_subtitle">sahih-kunuz-as-sunnah.vercel.app</string>
+    <string name="web_reload">Reload</string>
+    <string name="web_open_browser">Open in Browser</string>
+    <string name="web_back">Back</string>
+    <string name="web_forward">Forward</string>
+    <string name="web_offline_title">Unable to reach web edition</string>
+    <string name="web_offline_body">Check your internet connection or continue reading the offline native book chapters.</string>
+    <string name="web_retry">Try Again</string>
+</resources>

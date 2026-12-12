@@ -1,0 +1,6 @@
+{
+  "name": "Kunuz Sunnah",
+  "description": "Sahih Kunuz as-Sunnah — Authentic Treasures of the Prophetic Sunnah reader with bilingual Arabic & English hadiths, chapters, dhikr counters, search, bookmarks, and live web edition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

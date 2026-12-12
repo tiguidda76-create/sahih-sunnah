@@ -1,0 +1,46 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Parchment (Warm Editorial Daylight)
+val ParchmentBackground = Color(0xFFFAF6EE)
+val ParchmentSurface = Color(0xFFF3ECDD)
+val ParchmentSurfaceHigh = Color(0xFFEBE1CC)
+val ParchmentCard = Color(0xFFFFFDF8)
+val ParchmentInk = Color(0xFF1A2420)
+val ParchmentInkMuted = Color(0xFF526158)
+val ParchmentOutline = Color(0xFFD8CCB4)
+
+// Andalusian Emerald & Burnished Gold
+val AndalusianEmerald = Color(0xFF0F4C3A)
+val AndalusianEmeraldDark = Color(0xFF0A372A)
+val AndalusianEmeraldSoft = Color(0xFFD9EAE3)
+val BurnishedGold = Color(0xFFB38432)
+val BurnishedGoldSoft = Color(0xFFF6EBD5)
+val BurnishedGoldOnDark = Color(0xFFE2BA6A)
+val TerracottaAccent = Color(0xFF9E4B3B)
+
+// Sepia Sanctuary (Aged Manuscript)
+val SepiaBackground = Color(0xFFF2E6CE)
+val SepiaSurface = Color(0xFFE8D8B9)
+val SepiaSurfaceHigh = Color(0xFFDFC9A4)
+val SepiaCard = Color(0xFFF8EEDB)
+val SepiaInk = Color(0xFF2E2014)
+val SepiaInkMuted = Color(0xFF6B543E)
+val SepiaPrimary = Color(0xFF5C3A21)
+val SepiaPrimarySoft = Color(0xFFE4D0B5)
+val SepiaGold = Color(0xFF9E6B24)
+val SepiaOutline = Color(0xFFCBB592)
+
+// Emerald Night (Quiet Evening Study)
+val NightBackground = Color(0xFF0A1714)
+val NightSurface = Color(0xFF11241F)
+val NightSurfaceHigh = Color(0xFF19332C)
+val NightCard = Color(0xFF132923)
+val NightInk = Color(0xFFF2ECE0)
+val NightInkMuted = Color(0xFFA7BCB3)
+val NightEmerald = Color(0xFF5EC29A)
+val NightEmeraldContainer = Color(0xFF174536)
+val NightGold = Color(0xFFE2BA6A)
+val NightGoldContainer = Color(0xFF3E3119)
+val NightOutline = Color(0xFF28473E)
